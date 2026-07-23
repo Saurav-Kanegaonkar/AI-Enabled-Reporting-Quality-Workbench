@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="540" viewBox="0 0 1100 540">
+<rect width="1100" height="540" fill="#f8fafc"/><rect x="24" y="22" width="1052" height="496" rx="14" fill="white" stroke="#dbe3ee"/>
+<text x="56" y="70" font-family="Arial" font-size="27" font-weight="700" fill="#0f172a">Weekly reliability trend</text>
+<text x="56" y="98" font-family="Arial" font-size="15" fill="#64748b">Reconciliation rate across 18 reporting cycles</text><line x1="65" y1="420" x2="1040" y2="420" stroke="#cbd5e1"/><polyline points="70,201 123,202 176,202 229,201 282,202 335,202 388,202 441,202 494,201 547,202 600,202 653,202 706,201 759,202 812,202 865,202 918,202 971,201" fill="none" stroke="#0f766e" stroke-width="5"/><text x="70" y="465" font-family="Arial" font-size="14" fill="#64748b">Week 1</text><text x="990" y="465" font-family="Arial" font-size="14" fill="#64748b">Week 18</text><text x="70" y="135" font-family="Arial" font-size="16" fill="#0f766e">Higher is better</text>
+</svg>

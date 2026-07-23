@@ -1,0 +1,13 @@
+client_id,client_name,engagement_tier,team_size,delivery_region
+C01,Client 01,Enterprise,25,Southwest
+C02,Client 02,Strategic,32,Southwest
+C03,Client 03,Growth,39,Southwest
+C04,Client 04,Enterprise,18,Southwest
+C05,Client 05,Strategic,25,Southwest
+C06,Client 06,Growth,32,Southwest
+C07,Client 07,Enterprise,39,Southwest
+C08,Client 08,Strategic,18,National
+C09,Client 09,Growth,25,National
+C10,Client 10,Enterprise,32,National
+C11,Client 11,Strategic,39,National
+C12,Client 12,Growth,18,National

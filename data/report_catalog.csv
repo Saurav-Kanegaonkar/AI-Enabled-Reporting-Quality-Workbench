@@ -1,0 +1,5 @@
+report_id,report_name,primary_source,cadence,report_owner
+R01,Delivery Health,ERP,weekly,Analytics Operations
+R02,Financial Reconciliation,Finance,weekly,Analytics Operations
+R03,Pipeline Forecast,CRM,weekly,Analytics Operations
+R04,Service Operations,ITSM,weekly,Analytics Operations
